@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "name": "江苏 · 南京",
+    "city": "Nanjing",
+    "lnglat": [118.796, 32.060],
+    "date": "2026-03",
+    "img": "https://github.com/gaolee-max/my-photo-idea-/blob/main/nanjing20260318.jpeg?raw=true",
+    "description": "三月雨季暂无樱花。",
+    "stats": {
+      "photos": 12,
+      "temp": "15°C"
+    }
+]
